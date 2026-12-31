@@ -30,6 +30,7 @@ const EXPECTED_SLOP_FILES = [
   'gemini-autocomplete.md',
   'gemini-review.md',
   'gemini.md',
+  'jiyuritsu-haiku.md',
   'muse.md',
   'openhands.md',
   'qwen-max.md',
@@ -56,7 +57,7 @@ test('slop/ のファイル一覧が期待どおり', () => {
 
 test('すべての slop ファイルは見出しから始まり付録を持つ', () => {
   const markdownFiles = EXPECTED_SLOP_FILES.filter((name) => name.endsWith('.md'));
-  assert.equal(markdownFiles.length, 24);
+  assert.equal(markdownFiles.length, 25);
 
   for (const name of markdownFiles) {
     const text = read(join('slop', name));
